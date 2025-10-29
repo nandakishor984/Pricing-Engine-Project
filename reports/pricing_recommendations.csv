@@ -1,0 +1,4 @@
+product_id,name,category,base_price,avg_monthly_sales,current_stock,avg_competitor_price,stock_ratio,price_gap,forecasted_demand,recommended_price
+1,Laptop,Electronics,50000.0,11.0,50,52000.0,4.545454545454546,-2000.0,11.0,55001.0
+2,Shoes,Fashion,3000.0,19.0,100,2800.0,5.2631578947368425,200.0,19.0,3000.0
+3,Watch,Accessories,7000.0,5.5,30,7500.0,5.454545454545454,-500.0,5.5,7000.0
